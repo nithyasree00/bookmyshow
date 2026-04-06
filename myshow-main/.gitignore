@@ -1,0 +1,13 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+
+# Django
+#/staticfiles/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+.vercel
